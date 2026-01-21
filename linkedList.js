@@ -1,7 +1,9 @@
 import { Node } from './node.js';
 
 export class LinkedList {
-  head = null;
+  constructor(head = null) {
+    this.head = head;
+  }
   append(value) {
     if (this.head == null) {
       this.prepend(value);
